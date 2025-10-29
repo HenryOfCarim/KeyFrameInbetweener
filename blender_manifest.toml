@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "keyframe_inbetweener"
+name = "Add Remove Inbetweens"
+version = "0.1.0"
+tagline = "Add or remove empty frames betwee keyframes"
+maintainer = "HenryOfCarim"
+type = "add-on"
+tags = ["Animation"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+website = "https://github.com/HenryOfCarim/skinweights_copypaster"
+copyright = ["2025 HenryOfCarim"]
